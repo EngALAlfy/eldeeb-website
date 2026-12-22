@@ -1,7 +1,7 @@
 # Eldeeb Website (Company Website)
 
 > [!NOTE]
-> This is an older personal project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
+> This is an older project, shared publicly as-is and free for anyone to use or learn from. It is no longer updated or maintained, and it does not reflect my current skills or the standard of my professional work, so please do not use it to evaluate me.
 
 A company website for a construction contractor, built with Vue 2. It presents the company, groups its completed projects into categories and shows a photo gallery for each project.
 
